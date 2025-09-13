@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>📌 To-Do App</h1>
+      <button id="theme-toggle">🌙</button>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search tasks...">
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+        <option value="high">High Priority</option>
+      </select>
+      <button id="export">⬇ Export</button>
+      <input type="file" id="import" accept="application/json">
+    </div>
+
+    <div class="task-form">
+      <input type="text" id="task-input" placeholder="New task...">
+      <input type="date" id="due-date">
+      <select id="priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button id="add-task">➕ Add</button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
